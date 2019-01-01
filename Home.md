@@ -19,7 +19,7 @@ Much of the information presented is drawn from papers in the [Reading Library](
 * The [kinetic energy](https://en.wikipedia.org/wiki/Kinetic_energy) of a non-rotating object of mass "m" traveling at speed "v"
 is 1/2 (m*v^2)
 * [Projectile Motion](https://en.wikipedia.org/wiki/Projectile_motion)
-*[Physics of firearms](https://en.wikipedia.org/wiki/Physics_of_firearms)
+* [Physics of firearms](https://en.wikipedia.org/wiki/Physics_of_firearms)
 ## Observations / Insights
 * TBD
 
