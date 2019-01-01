@@ -4,6 +4,7 @@
 ![](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Capture.PNG)
 It is rocket science.  If you love graphs, equations, loads of research, you've come to the right place. If not browse through and snag what is useful.
 
+Much of the information presented is drawn from papers in the [Reading Library](foobar)
 ## Theory / Models / Approximations
 * Muzzle Blast
 * Sonic Shock Wave
