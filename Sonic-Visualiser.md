@@ -7,3 +7,5 @@ My go to tool for audio analysis. High learning curve, but the interactive setti
 This is not a video or audio editor.  To perform analysis on the audio portion of .mp4, first extract the audio to the appropriate file (I use VLC to extract audio to either a .wav or .mp3).
 
 This program is also not designed to "align" multiple files.  Multiple files can be compared but be prepared for a few headaches.
+
+![Sample Session in Sonic Visualiser](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Images/Capture.PNG)
