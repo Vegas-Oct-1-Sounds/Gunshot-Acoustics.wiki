@@ -23,9 +23,9 @@ is 1/2 (m*v^2)
 * [Stopping Power](https://en.wikipedia.org/wiki/Stopping_power)
 ## Observations / Insights
 * TBD
-* ** Why ** some volleys sound like multiple shooters but are not !
-* ** Why ** different "lag" times may not indicate multiple shooting locations.
-* ** When ** different "lag" times will indicate multiple shooting locations.
+* **Why** some volleys sound like multiple shooters but are not !
+* **Why** different "lag" times may not indicate multiple shooting locations.
+* **When** different "lag" times will indicate multiple shooting locations.
 
 ## Tools
 * Your Brain
