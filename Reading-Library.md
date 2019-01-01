@@ -23,6 +23,8 @@
  
          D0 = (delta*speed of sound)/(1-cos(alpha))
 
-    where alpha is the arrival angle between shock and muzzle waves.
+    where delta is the difference between the time of arrival
+    of the shock and muzzle sounds and alpha is the arrival angle 
+    between shock and muzzle waves.
 
 
