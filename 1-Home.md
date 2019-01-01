@@ -2,14 +2,15 @@
 
 ***
 ![](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Capture.PNG)
+It is rocket science.  If you love graphs, equations, loads of research, you've come to the right place. If not browse through and snag what is useful.
 
-
-## Theory
+## Theory / Models / Approximations
 * Muzzle Blast
 * Sonic Shock Wave
 * "Lag"
-* 
-## Observations
+* Time Domain Analysis
+* Frequency Domain Analysis
+## Observations / Insights
 
 ## Tools
 * Your Brain
