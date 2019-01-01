@@ -20,6 +20,7 @@ Much of the information presented is drawn from papers in the [Reading Library](
 is 1/2 (m*v^2)
 * [Projectile Motion](https://en.wikipedia.org/wiki/Projectile_motion)
 * [Physics of firearms](https://en.wikipedia.org/wiki/Physics_of_firearms)
+* [Stopping Power](https://en.wikipedia.org/wiki/Stopping_power)
 ## Observations / Insights
 * TBD
 
