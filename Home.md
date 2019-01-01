@@ -1,15 +1,15 @@
-# Welcome to the Gunshot-Acoustics wiki!
+# Vegas Sounds & Gunshot-Acoustics on October 1, 2017!
 
 ***
 ![](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Capture.PNG)
 
 
-
+## Theory
 * Muzzle Blast
 * Sonic Shock Wave
 * "Lag"
 * 
-* Observations
+## Observations
 
 ## Tools
 * Your Brain
