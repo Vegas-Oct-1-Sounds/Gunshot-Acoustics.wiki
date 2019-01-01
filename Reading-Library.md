@@ -6,4 +6,4 @@
 
 [20 -- Introduction toForensic Gunshot Acoustics](Library/An_introduction_to_forensic_gunshot_acoustics.pdf#2)
 
-<A HREF="Library/An_introduction_to_forensic_gunshot_acoustics.pdf#2#page=4">
+[foo]("Library/An_introduction_to_forensic_gunshot_acoustics.pdf#2#page=4")
