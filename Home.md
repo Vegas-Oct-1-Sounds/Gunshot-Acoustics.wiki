@@ -16,7 +16,7 @@ Much of the information presented is drawn from papers in the [Reading Library](
 * TBD
 ## Golden Nuggets / Rules of Thumb / Common Sense
 * TBD
-* The kinetic energy of a non-rotating object of mass "m" traveling at speed "v"
+* The [kinetic energy](https://en.wikipedia.org/wiki/Kinetic_energy) of a non-rotating object of mass "m" traveling at speed "v"
 is 1/2 (m*v^2)
 ## Observations / Insights
 * TBD
