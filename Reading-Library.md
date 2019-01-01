@@ -5,7 +5,8 @@
 [10 -- Acoustic Gunshot Localization Systems](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Library/Ramos_2015_On%20acoustic%20gunshot%20localization%20systems.pdf)
 
     Good introduction to the concepts of gunshot acoustics including muzzle
-    blast, sonic shockwave, multipath propogation, sniper location systems, etc.
+    blast, sonic shockwave, multipath propogation, sniper location systems, N-wave,
+    direct and 3rd order shockwave propogation, noise reduction techniques.
 
 [20 -- Introduction to Forensic Gunshot Acoustics](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Library/An_introduction_to_forensic_gunshot_acoustics.pdf)
 
