@@ -8,7 +8,7 @@ angles alpha, beta, and theta are related:
 
     beta is the "miss" angle from the shooters perspective.  The more accurate the shot, the 
     smaller beta becomes. Correspondingly, the more accurate the shot, alpha gets larger and 
-    approaches 90 while beta gets smaller and approaches 0.
+    approaches 90 while theta gets smaller and approaches 0.
 
 
 Under the conditions where alpha approaches 0 (the bullet hits it's target), the above equation
