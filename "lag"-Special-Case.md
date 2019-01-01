@@ -1,4 +1,4 @@
-If and only if the trajectory of the projectile is aligned with the observer will differing lag times indicate multiple shooters.  That is:
+If and only if the trajectory of the projectile(s) are aligned with the observer(s) will differing lag times indicate multiple shooters.  That is:
 
     D0 = (delta * speed of sound)/(1 - cos(alpha))
 
@@ -21,3 +21,11 @@ reduces to:
 
 Thus only when the projectile is very close to the observer will the delta between muzzle arrival
 time and sonicwave arrival time (delta), accurately predict shooter distance.
+
+Thus in the case of multiple observed lag times for one observer, both projectile trajectories
+would have to be known to be very close to the observer before two shooter locations is a 
+possibility.
+
+Similiarly in the case of multiple observed lag times for two observers, again each projectile trajectory
+would again have to be very close to the respective observer before a direct comparison of lags
+could be made without consideration of "miss" angle.
