@@ -12,3 +12,4 @@
 
 ## Tools
 * Sonic Visualizer
+* VLC
