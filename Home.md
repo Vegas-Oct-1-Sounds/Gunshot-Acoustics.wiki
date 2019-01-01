@@ -11,7 +11,11 @@ Much of the information presented is drawn from papers in the [Reading Library](
 * "Lag"
 * Time Domain Analysis
 * Frequency Domain Analysis
+* etc. etc. etc.
+## Though Experiments
+## Golden Nuggets / Rules of Thumb
 ## Observations / Insights
+* TBD
 
 ## Tools
 * Your Brain
