@@ -11,5 +11,5 @@
 * Observations
 
 ## Tools
-* [Sonic Visualiser](foobar)
+* [Sonic Visualiser](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/wiki/Sonic-Visualiser)
 * VLC
