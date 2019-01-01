@@ -1,4 +1,4 @@
-# Vegas Sounds & Gunshot-Acoustics on October 1, 2017!
+# Vegas Sounds & Gunshot-Acoustics on 10/1/17
 
 ***
 ![](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Capture.PNG)
