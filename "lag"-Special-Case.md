@@ -11,7 +11,7 @@ angles alpha, beta, and theta are related:
     approaches 90 while theta gets smaller and approaches 0.
 
 
-Under the conditions where alpha approaches 0 (the bullet hits it's target), the above equation
+Under the conditions where alpha approaches 90 (the bullet hits it's target), the above equation
 reduces to:
 
     D0 = (delta * speed of sound) / (1 - cos(90))
