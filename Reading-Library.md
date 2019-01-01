@@ -19,7 +19,10 @@
     waves and muzzle blast are detected wherein muzzle blast detection may be incomplete 
     or inconclusive. Iterative/genetic algorithm.
   
-    Initial guess of distance to shooter is approximately 
+    Initial guess of distance to shooter is approximately
+ 
          D0 = (delta*speed of sound)/(1-cos(alpha))
+
+    where alpha is the arrival angle between shock and muzzle waves.
 
 
