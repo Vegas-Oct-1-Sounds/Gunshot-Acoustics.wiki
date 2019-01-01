@@ -13,7 +13,9 @@ Much of the information presented is drawn from papers in the [Reading Library](
 * Frequency Domain Analysis
 * etc. etc. etc.
 ## Though Experiments
-## Golden Nuggets / Rules of Thumb
+* TBD
+## Golden Nuggets / Rules of Thumb / Common Sense
+* TBD
 ## Observations / Insights
 * TBD
 
