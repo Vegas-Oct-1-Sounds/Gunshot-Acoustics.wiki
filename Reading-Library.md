@@ -2,3 +2,5 @@
 
 
 ***
+[Acoustic Gunshot Localization Systems](https://github.com/Vegas-Oct-1-Sounds/Gunshot-Acoustics/blob/master/Library/Ramos_2015_On%20acoustic%20gunshot%20localization%20systems.pdf)
+
