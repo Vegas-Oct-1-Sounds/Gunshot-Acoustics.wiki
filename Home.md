@@ -5,6 +5,10 @@
 It is rocket science.  If you love graphs, equations, loads of research, you've come to the right place. If not browse through and snag what is useful.
 
 Much of the information presented is drawn from papers in the [Reading Library](Reading-Library)
+
+## External Links
+* [The Sound of Bullets](http://www.firearmsid.com/Feature%20Articles/soundofbullets/soundofbullets2.htm)
+
 ## Theory / Models / Approximations
 * Muzzle Blast
 * Sonic Shock Wave
