@@ -16,3 +16,6 @@
 Just adding some stuff to see how it works.  
 
 ### Guess just stuck on simple text
+
+How do we make headings?  
+How do we insert images?  
