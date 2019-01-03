@@ -4,7 +4,7 @@
 
 | Time | 22:1.x.xx | 22:1x.xx |  
 | Shot Count | 101 |  
-| Duration | 09.76s |  
+| Duration | 09.76s |   |  
 
 [[bar][foo]]
 ### Oasis Apartments
