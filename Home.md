@@ -1,7 +1,7 @@
 # Vegas Sounds & Gunshot-Acoustics on 10/1/17
 
 ***
-
+[[Purpose]]
 
 Much of the information presented is drawn from papers in the [Reading Library](Reading-Library)
 
