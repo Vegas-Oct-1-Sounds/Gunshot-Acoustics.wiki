@@ -1,3 +1,7 @@
+<head>
+  <link rel="import" href="inc.md">
+</head>
+
 [[Home]] [[Theory]] [[Libary]] [[Papers]] [[Markdown]]
 # Vegas Sounds & Gunshot-Acoustics on 10/1/17
 
