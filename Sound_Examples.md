@@ -1,0 +1,8 @@
+[[Sonic Blast]]
+[[Sonic Blast]]
+[[Sonic Blast]]
+[[Sonic Blast]]
+[[Sonic Blast]]
+[[Sonic Blast]]
+[[Sonic Blast]]
+[[Sonic Blast]]
