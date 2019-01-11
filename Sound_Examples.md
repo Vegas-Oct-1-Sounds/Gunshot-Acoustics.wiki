@@ -1,4 +1,4 @@
-[[Sonic Blast]]
+[[Sonic_Blast]]
 [[Muzzle]]
 [[Lag]]
 [[Horn]]
