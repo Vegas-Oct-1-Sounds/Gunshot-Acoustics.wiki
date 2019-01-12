@@ -3,7 +3,7 @@
   <link rel="import" href="inc.md">
 </head>
 
--- [[Home]] --  [[Theory]] --  [[Libary]] -- [[Papers]] -- [[Markdown]] --
+-- [[Home]] --  [[Theory]] --  [[Library]] -- [[Papers]] -- [[Markdown]] --
 # Vegas Sounds & Gunshot-Acoustics on 10/1/17
 
 ***
